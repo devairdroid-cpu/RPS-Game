@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors Oyunu</title>
+    <link rel="stylesheet" href="styles.CSS" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Rock Paper Scissors</h1>
+      <div class="score-board">
+        <div class="score">
+          <p>Sizin Skorunuz: <span id="player-score">0</span></p>
+        </div>
+        <div class="score">
+          <p>Kompüterin Skoru: <span id="computer-score">0</span></p>
+        </div>
+      </div>
+      <div class="choices">
+        <button id="rock" class="choice-btn">
+          <img
+            src="https://img.icons8.com/ios/50/000000/rock--v1.png"
+            alt="Rock" />
+          <span>Daş</span>
+        </button>
+        <button id="paper" class="choice-btn">
+          <img
+            src="https://img.icons8.com/ios/50/000000/paper.png"
+            alt="Paper" />
+          <span>Kağız</span>
+        </button>
+        <button id="scissors" class="choice-btn">
+          <img
+            src="https://img.icons8.com/ios/50/000000/scissors.png"
+            alt="Scissors" />
+          <span>Qayçı</span>
+        </button>
+      </div>
+      <div id="result" class="result"></div>
+      <button id="reset" class="reset-btn">Oyunu Yenidən Başlat</button>
+    </div>
+    <script src="srp.js"></script>
+  </body>
+</html>
